@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ult1mat3-pc.github.io/sitemap.xml
